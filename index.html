@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="SIA Graphics — flex printing, banners, vinyl prints, visiting cards, invitations, personalised products and graphic design at Charichhaka, Ganjam.">
+<meta name="theme-color" content="#101f50">
+<title>SIA Graphics | Flex Print Shop</title>
+<style>
+:root{--navy:#101f50;--blue:#173c9b;--pink:#ed1674;--yellow:#ffd52a;--ink:#18233d;--muted:#64708a;--paper:#f6f8fc;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 4px 18px #08163b33}
+.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.3px;font-size:1.25rem}
+.logo{width:46px;height:46px;border-radius:13px;background:linear-gradient(135deg,var(--yellow),var(--pink),#17b7e8);display:grid;place-items:center;color:#fff;font-weight:1000;font-size:1.05rem;text-shadow:0 2px 5px #0006;border:2px solid #ffffff55}
+.brand small{display:block;font-size:.64rem;letter-spacing:2px;color:#c9d6ff;font-weight:700}
+nav{display:flex;gap:22px;align-items:center;font-size:.92rem}nav a{color:#e9eeff}nav a:hover{color:var(--yellow)}
+.menu{display:none;background:transparent;color:white;border:1px solid #ffffff66;border-radius:8px;padding:8px 12px}
+.hero{background:radial-gradient(circle at 80% 20%,#2e55b5 0,transparent 32%),linear-gradient(125deg,#0d1b49,#173b91 65%,#101f50);color:#fff;padding:82px 0 76px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.eyebrow{color:var(--yellow);font-size:.8rem;font-weight:800;letter-spacing:3px;text-transform:uppercase}
+h1{font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.02;margin:14px 0 20px;letter-spacing:-2px}
+.hero p{font-size:1.1rem;color:#e0e8ff;max-width:590px}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:10px;font-weight:800;transition:.2s}
+.btn:hover{transform:translateY(-2px)}.primary{background:var(--yellow);color:#14234d}.outline{border:1px solid #ffffff88;color:#fff}
+.hero-art{min-height:300px;border:1px solid #ffffff30;border-radius:26px;background:linear-gradient(145deg,#ffffff18,#ffffff08);padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:14px;transform:rotate(1deg)}
+.tile{border-radius:18px;padding:18px;min-height:120px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;font-weight:800;box-shadow:0 12px 25px #07143c55}
+.tile b{font-size:2rem}.tile span{font-size:.9rem}.t1{background:linear-gradient(135deg,#ec1676,#ff7b45)}.t2{background:linear-gradient(135deg,#087fc5,#21c4d6)}.t3{background:linear-gradient(135deg,#5941c8,#a54de0)}.t4{background:linear-gradient(135deg,#e4a900,#ffdc37);color:#17234c}
+section{padding:76px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 38px}.section-head .eyebrow{color:var(--pink)}h2{font-size:clamp(2rem,4vw,2.8rem);line-height:1.12;margin:8px 0 12px;color:var(--navy)}.section-head p{color:var(--muted);margin:0}
+.services{background:var(--paper)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid #e7ebf3;border-radius:17px;padding:24px;box-shadow:0 8px 24px #13285a08}
+.card .ico{width:48px;height:48px;border-radius:13px;display:grid;place-items:center;font-size:1.5rem;background:#eaf0ff;margin-bottom:16px}
+.card h3{margin:0 0 7px;color:var(--navy);font-size:1.12rem}.card p{margin:0;color:var(--muted);font-size:.94rem}
+.price{background:#fff}.price-box{max-width:850px;margin:auto;border:1px solid #e5e9f1;border-radius:16px;overflow:hidden}
+.price-title{background:var(--navy);color:#fff;padding:18px 22px;font-weight:800;display:flex;justify-content:space-between;gap:10px}
+.price-row{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:12px;padding:13px 22px;border-top:1px solid #edf0f5;align-items:center}
+.price-row.head{background:#f2f5fb;font-size:.78rem;text-transform:uppercase;letter-spacing:1px;font-weight:800;color:#5d6881}
+.price-row strong{font-size:.95rem}.price-row span{color:var(--muted);font-size:.92rem}.price-row .amount{color:var(--navy);font-weight:700}
+.price-note{text-align:center;color:var(--muted);font-size:.86rem;margin:15px 0 0}
+.about{background:#f6f8fc}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.about-panel{background:var(--navy);border-radius:22px;color:#fff;padding:34px}
+.about-panel h3{font-size:1.7rem;margin:0 0 12px}.about-panel p{color:#dbe4ff}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}.checks span{font-weight:700;font-size:.92rem}.checks span:before{content:"✓";color:var(--yellow);margin-right:8px}
+.contact{background:#fff}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.contact-card{border:1px solid #e5e9f1;border-radius:18px;padding:27px}.contact-card h3{margin-top:0;color:var(--navy)}.contact-line{margin:14px 0;color:var(--muted)}.contact-line strong{display:block;color:var(--ink)}
+.contact-cta{background:linear-gradient(135deg,#14265e,#1d48a6);color:#fff;border-radius:18px;padding:30px;display:flex;flex-direction:column;justify-content:center}.contact-cta h3{font-size:1.8rem;margin:0 0 10px}.contact-cta p{color:#dbe5ff}
+footer{background:#0b173d;color:#c7d2f3;padding:25px 0;font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:800px){nav{display:none;position:absolute;top:74px;left:0;right:0;background:var(--navy);padding:18px 4%;flex-direction:column;align-items:flex-start}.menu{display:block}nav.open{display:flex}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:60px 0}.hero-art{max-width:520px}.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:540px){.price-box{overflow-x:auto}.price-row{min-width:520px}.price-title{min-width:520px}.cards{grid-template-columns:1fr}.price-row{grid-template-columns:1.2fr .8fr .7fr;padding:12px;font-size:.85rem}.price-row strong{font-size:.86rem}.price-row span{font-size:.82rem}.price-title{font-size:.95rem}.checks{grid-template-columns:1fr}.hero-art{min-height:250px;padding:14px}.tile{min-height:105px;padding:14px}.tile b{font-size:1.6rem}section{padding:58px 0}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#top"><span class="logo">SiA</span><span>SIA GRAPHICS<small>FLEX PRINT SHOP</small></span></a>
+  <button class="menu" aria-label="Toggle navigation" onclick="document.querySelector('nav').classList.toggle('open')">Menu ☰</button>
+  <nav><a href="#top">Home</a><a href="#services">Services</a><a href="#prices">Price List</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+ </div>
+</header>
+<main>
+<section class="hero" id="top">
+ <div class="wrap hero-grid">
+  <div><div class="eyebrow">Design · Print · Create</div><h1>Your Ideas.<br>Our Printing.</h1>
+   <p>Your local creative and printing partner for flex banners, vinyl prints, business stationery, personalised gifts and graphic design.</p>
+   <div class="actions"><a class="btn primary" href="https://wa.me/919938118684?text=Hello%20SIA%20Graphics%2C%20I%20want%20to%20enquire%20about%20your%20services." target="_blank" rel="noopener">WhatsApp Us ↗</a><a class="btn outline" href="#services">Explore Services</a></div>
+  </div>
+  <div class="hero-art" aria-label="SIA Graphics service highlights">
+   <div class="tile t1"><b>▤</b><span>Flex & Banners</span></div><div class="tile t2"><b>✦</b><span>Vinyl & Stickers</span></div>
+   <div class="tile t3"><b>▧</b><span>Cards & Stationery</span></div><div class="tile t4"><b>✎</b><span>Custom Design</span></div>
+  </div>
+ </div>
+</section>
+<section class="services" id="services">
+ <div class="wrap"><div class="section-head"><div class="eyebrow">What we do</div><h2>Printing & Design Services</h2><p>From everyday business printing to special occasions and personalised products.</p></div>
+ <div class="cards">
+  <article class="card"><div class="ico">🖨️</div><h3>Banners & Display</h3><p>Flex banners, vinyl prints, hoardings, posters and stickers.</p></article>
+  <article class="card"><div class="ico">💳</div><h3>Cards & Stationery</h3><p>Visiting cards, invitation card printing, ID cards and bill books.</p></article>
+  <article class="card"><div class="ico">👕</div><h3>T-shirt Printing</h3><p>Personalised T-shirt printing for gifts, teams and events.</p></article>
+  <article class="card"><div class="ico">☕</div><h3>Mug Printing</h3><p>Custom printed mugs for memorable gifts and occasions.</p></article>
+  <article class="card"><div class="ico">🖼️</div><h3>Photo Framing</h3><p>Photo framing to display your favourite memories.</p></article>
+  <article class="card"><div class="ico">🎨</div><h3>Logo & Graphic Design</h3><p>Creative logo and graphic design for your business and events.</p></article>
+ </div></div>
+</section>
+<section class="price" id="prices">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">Our rates</div><h2>Price List</h2><p>Clear pricing for popular print services. All prices are in Indian Rupees (₹).</p></div>
+
+  <div class="price-box">
+   <div class="price-title"><span>Banners & paper prints</span><span>Prices in ₹</span></div>
+   <div class="price-row head"><span>Star flex banner size</span><span>Unit</span><span>Price</span></div>
+   <div class="price-row"><strong>3 × 4 ft</strong><span>Per banner</span><span class="amount">₹350</span></div>
+   <div class="price-row"><strong>4 × 5 ft</strong><span>Per banner</span><span class="amount">₹450</span></div>
+   <div class="price-row"><strong>4 × 6 ft</strong><span>Per banner</span><span class="amount">₹650</span></div>
+   <div class="price-row"><strong>5 × 6 ft</strong><span>Per banner</span><span class="amount">₹800</span></div>
+
+   <div class="price-title"><span>Media rates</span><span>Per sq ft</span></div>
+   <div class="price-row head"><span>Media</span><span>Unit</span><span>Price</span></div>
+   <div class="price-row"><strong>Star media</strong><span>Per sq ft</span><span class="amount">₹25</span></div>
+   <div class="price-row"><strong>Regular media</strong><span>Per sq ft</span><span class="amount">₹12</span></div>
+   <div class="price-row"><strong>H/L media</strong><span>Per sq ft</span><span class="amount">₹18</span></div>
+   <div class="price-row"><strong>Vinyl</strong><span>Per sq ft</span><span class="amount">₹40</span></div>
+   <div class="price-row"><strong>Backlit</strong><span>Per sq ft</span><span class="amount">₹40</span></div>
+   <div class="price-row"><strong>Black-back media</strong><span>Per sq ft</span><span class="amount">₹26</span></div>
+   <div class="price-row"><strong>Sun board</strong><span>Per sq ft</span><span class="amount">₹20</span></div>
+   <p class="price-note">Add ₹100 for design on all per-square-foot media rates.</p>
+
+   <div class="price-title"><span>Bill books, pamphlets & binding</span><span>Prices in ₹</span></div>
+   <div class="price-row head"><span>Multicolour bill books</span><span>Quantity</span><span>Price</span></div>
+   <div class="price-row"><strong>5 × 7 in</strong><span>2 books</span><span class="amount">₹550</span></div>
+   <div class="price-row"><strong>6 × 8 in</strong><span>2 books</span><span class="amount">₹550</span></div>
+   <div class="price-row"><strong>A4</strong><span>2 books</span><span class="amount">₹800</span></div>
+   <p class="price-note">Minimum order: 2 books. Get 35% off on an order of 10 books.</p>
+   <div class="price-row head"><span>Multicolour pamphlets</span><span>Quantity</span><span>Price</span></div>
+   <div class="price-row"><strong>A4</strong><span>1,000 pieces</span><span class="amount">₹2,500</span></div>
+   <div class="price-row"><strong>A3</strong><span>1,000 pieces</span><span class="amount">₹6,200</span></div>
+   <div class="price-row head"><span>Binding</span><span>Unit</span><span>Price</span></div>
+   <div class="price-row"><strong>Spiral binding</strong><span>Per binding</span><span class="amount">From ₹25</span></div>
+   <div class="price-row"><strong>Wiro binding</strong><span>Per binding</span><span class="amount">₹35</span></div>
+
+   <div class="price-title"><span>Cards & invitations</span><span>Prices in ₹</span></div>
+   <div class="price-row head"><span>Visiting cards · 300 GSM glossy</span><span>Single-sided</span><span>Double-sided</span></div>
+   <div class="price-row"><strong>100 cards</strong><span class="amount">₹200</span><span class="amount">₹300</span></div>
+   <div class="price-row"><strong>200 cards</strong><span class="amount">₹300</span><span class="amount">₹350</span></div>
+   <div class="price-row"><strong>500 cards</strong><span class="amount">₹450</span><span class="amount">₹650</span></div>
+   <div class="price-row"><strong>1,000 cards</strong><span class="amount">₹800</span><span class="amount">₹1,200</span></div>
+
+   <div class="price-row head"><span>Non-tearable visiting cards</span><span>Single-sided</span><span>Double-sided</span></div>
+   <div class="price-row"><strong>500 cards</strong><span class="amount">₹600</span><span class="amount">₹650</span></div>
+   <div class="price-row"><strong>1,000 cards</strong><span class="amount">₹1,000</span><span class="amount">₹1,200</span></div>
+   <p class="price-note">Optional lamination: extra 15–25 paise per card.</p>
+
+   <div class="price-row head"><span>Ganga cards · 100 GSM</span><span>Single colour / card</span><span>Multicolour with photo / card</span></div>
+   <div class="price-row"><strong>Standard</strong><span class="amount">₹1.00</span><span class="amount">₹4.00</span></div>
+   <div class="price-row"><strong>Two-fold</strong><span class="amount">₹2.50</span><span class="amount">₹6.50</span></div>
+   <p class="price-note">Minimum order for Ganga cards: 100 cards.</p>
+
+   <div class="price-row head"><span>Invitations & ID cards</span><span>Unit</span><span>Price</span></div>
+   <div class="price-row"><strong>Invitation card</strong><span>Per card</span><span class="amount">₹5–₹55</span></div>
+   <div class="price-row"><strong>ID card</strong><span>Per card</span><span class="amount">₹15–₹100</span></div>
+   <p class="price-note">Custom invitation cards are available.</p>
+
+   <div class="price-row head"><span>PVC cards</span><span>Both sides printed</span><span>Price / card</span></div>
+   <div class="price-row"><strong>Standard print</strong><span>Both sides</span><span class="amount">₹50</span></div>
+   <div class="price-row"><strong>Permanent print</strong><span>Both sides</span><span class="amount">₹80</span></div>
+
+   <div class="price-title"><span>Photos, frames & gifts</span><span>Prices in ₹</span></div>
+   <div class="price-row head"><span>Wooden photo frames</span><span>Size</span><span>Price / frame</span></div>
+   <div class="price-row"><strong>4 × 6 in</strong><span>Per frame</span><span class="amount">₹100</span></div>
+   <div class="price-row"><strong>5 × 7 in</strong><span>Per frame</span><span class="amount">₹140</span></div>
+   <div class="price-row"><strong>9 × 6 in</strong><span>Per frame</span><span class="amount">₹200</span></div>
+   <div class="price-row"><strong>8 × 12 in</strong><span>Per frame</span><span class="amount">₹300–₹350</span></div>
+   <div class="price-row"><strong>12 × 18 in</strong><span>Per frame</span><span class="amount">₹700–₹850</span></div>
+
+   <div class="price-row head"><span>Glass photo frames · printed directly on glass</span><span>Size</span><span>Price / frame</span></div>
+   <div class="price-row"><strong>4 × 6 in</strong><span>Per frame</span><span class="amount">₹350</span></div>
+   <div class="price-row"><strong>6 × 8 in</strong><span>Per frame</span><span class="amount">₹450</span></div>
+   <div class="price-row"><strong>8 × 6 in</strong><span>Per frame</span><span class="amount">₹550</span></div>
+
+   <div class="price-row head"><span>Light frames</span><span>Size</span><span>Price / frame</span></div>
+   <div class="price-row"><strong>A4</strong><span>Per frame</span><span class="amount">₹550</span></div>
+   <div class="price-row"><strong>A3</strong><span>Per frame</span><span class="amount">₹1,050</span></div>
+
+   <div class="price-row head"><span>Passport photos</span><span>Copies</span><span>Price / set</span></div>
+   <div class="price-row"><strong>Small set</strong><span>8 copies</span><span class="amount">₹40</span></div>
+   <div class="price-row"><strong>Medium set</strong><span>16 copies</span><span class="amount">₹70</span></div>
+   <div class="price-row"><strong>Large set</strong><span>32 copies</span><span class="amount">₹100</span></div>
+
+   <div class="price-row head"><span>T-shirt printing</span><span>Order size</span><span>Price / piece</span></div>
+   <div class="price-row"><strong>Multicolour sublimation</strong><span>Up to 50 prints</span><span class="amount">₹50</span></div>
+   <div class="price-row"><strong>Multicolour sublimation</strong><span>More than 50 prints</span><span class="amount">₹30</span></div>
+   <div class="price-row"><strong>Single colour, single design</strong><span>100 pieces</span><span class="amount">₹10</span></div>
+   <div class="price-row"><strong>Vinyl sticker print</strong><span>Per piece</span><span class="amount">From ₹75</span></div>
+   <div class="price-row"><strong>Mug printing</strong><span>Per mug</span><span class="amount">From ₹150</span></div>
+  </div>
+  <p class="price-note">For hoardings, posters, sticker sheets or logo design, contact the shop for a quote. Prices and availability should be confirmed before placing an order.</p>
+ </div>
+</section>
+<section class="about" id="about"><div class="wrap about-grid">
+ <div><div class="eyebrow">About SIA Graphics</div><h2>Creative work, quality printing.</h2><p>At SIA Graphics, we help turn your ideas into print. Visit us for printing, personalised products and graphic design enquiries.</p><div class="checks"><span>Business printing</span><span>Event materials</span><span>Personalised gifts</span><span>Graphic design</span></div></div>
+ <div class="about-panel"><h3>Need something printed?</h3><p>Tell us what you need, share your size and quantity, and contact us for a quotation.</p><a class="btn primary" href="https://wa.me/919938118684?text=Hello%20SIA%20Graphics%2C%20please%20share%20a%20quotation." target="_blank" rel="noopener">Get a Quick Quote ↗</a></div>
+</div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">Get in touch</div><h2>Visit or Contact Us</h2><p>For orders, pricing and design enquiries, contact SIA Graphics.</p></div>
+ <div class="contact-grid">
+  <div class="contact-card"><h3>SIA Graphics — Flex Print Shop</h3>
+   <div class="contact-line"><strong>Call / WhatsApp</strong><a href="tel:+919938118684">9938118684</a></div>
+   <div class="contact-line"><strong>Address</strong>In front of Aadarsha Vidyalaya,<br>Charichhaka, Ganjam, Odisha, India</div>
+   <div class="contact-line"><strong>Business</strong>Design · Print · Create</div>
+  </div>
+  <div class="contact-cta"><h3>Let's make it happen.</h3><p>Message us on WhatsApp with your printing requirements. We’ll get back to you.</p><a class="btn primary" href="https://wa.me/919938118684?text=Hello%20SIA%20Graphics%2C%20I%20have%20a%20printing%20enquiry." target="_blank" rel="noopener">Chat on WhatsApp ↗</a></div>
+ </div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> SIA Graphics. All rights reserved.</span><span>Design · Print · Create | Charichhaka, Ganjam</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('nav').classList.remove('open')));</script>
+</body></html>
